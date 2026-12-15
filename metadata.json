@@ -1,0 +1,6 @@
+{
+  "name": "Deeking Travel",
+  "description": "Minimalist luxury travel consultation and VIP concierge services",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
